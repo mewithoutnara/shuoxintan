@@ -51,10 +51,12 @@ Solo performance <br>
 Vernissage Concert <em>Jingru Cheng / Zhan Chen</em> <br>
 07 Nov 2026, KV Leipzig <br>
 <br>
-<em>ent-decken</em> duo w/ Jun-y Ciao, prepared pipe organ + soprano saxophone <br>
+<em>ent-decken</em> | prepared pipe organ + soprano saxophone <br>
+duo w/ Jun-y Ciao <br>
 06 Nov 2026, Altkatholische Friedenskirche, Essen <br>
 <br>
-<em>les choses</em> Duo performance w/ Francesco Toninelli <br>
+<em>les choses</em> <br>
+Duo performance w/ Francesco Toninelli <br>
 04 Nov 2026, <em>Bruitkasten</em>, Gemeinde Köln <br>
 <br>
 <em>Solo + Duo</em> w/ Nika Son <br>
