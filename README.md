@@ -22,11 +22,12 @@ Her work has been released on labels such as [SUPERPANG (IT)](https://e---e.band
 ## **Events** 
 
 **2027** <br>
-<em>Residency q-o2</em> w/ ensemble [ _  _  _ ] <br>
-September, Brussels <br>
-<br>
+
 <em>Residency Kathrin Preis</em> <br>
 June 6-13, Jazzinstitut Darmstadt <br>
+<br>
+<em>Residency q-o2</em> w/ ensemble [ _  _  _ ] <br>
+5-18 April, Brussels <br>
 <br>
 <em>Solo</em> <br>
 Festival April 02-04 @ HKW, Berlin <br>
@@ -38,22 +39,22 @@ TBC, Experimentik, Berlin <br>
 <em>le huit intérieur</em> | a lap-top performance <br>
 03 Dec 2026, a-musik, Köln <br>
 <br>
-<em> Variable Apparente </em> | computer music improvisation as fixed-media <br>
-Diffusion Festival <br>
-Nov 2026, High Zero Foundation, Baltimore USA <br>
-<br>
 <em>ensemble [ _  _  _ ] </em> <br>
 Finissage Concert <em>Catherine Christer Hennix: Cosmological Critique</em> <br>
 15 Nov 2026, Badischer Kunstverein, Karlsruhe <br>
+<br>
+<em> Variable Apparente </em> <br>
+Diffusion | High Zero's festival of electro acoustic sound <br>
+13 Nov 2026, High Zero Foundation, Baltimore USA <br>
 <br>
 Solo performance <br>
 Vernissage Concert <em>Jingru Cheng / Zhan Chen</em> <br>
 07 Nov 2026, KV Leipzig <br>
 <br>
-<em>Wind to wind</em> duo w/ Jun-y Ciao, pipe organ + soprano saxophone <br>
+<em>ent-decken</em> duo w/ Jun-y Ciao, prepared pipe organ + soprano saxophone <br>
 06 Nov 2026, Altkatholische Friedenskirche, Essen <br>
 <br>
-Duo performance w/ Francesco Toninelli <br>
+<em>les choses</em> Duo performance w/ Francesco Toninelli <br>
 04 Nov 2026, <em>Bruitkasten</em>, Gemeinde Köln <br>
 <br>
 <em>Solo + Duo</em> w/ Nika Son <br>
