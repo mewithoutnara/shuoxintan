@@ -22,7 +22,10 @@ Her work has been released on labels such as [SUPERPANG (IT)](https://e---e.band
 ## **Events** 
 
 **2027** <br>
-
+<br>
+<em>Solo</em> <br>
+Aug 2027, <em>you and me festival</em>, Beijing <br>
+<br>
 <em>Residency Kathrin Preis</em> <br>
 June 6-13, Jazzinstitut Darmstadt <br>
 <br>
@@ -33,7 +36,10 @@ June 6-13, Jazzinstitut Darmstadt <br>
 16, Apr 2027, <em>gram bacht</em>, Mechelen <br>
 <br>
 <em>Solo</em> <br>
-16, Jan 2027, Xiaoye Space, Beijing <br>
+16, Jan 2027, 小野空间, Beijing <br>
+<br>
+<em>Solo</em> <br>
+? Jan 2027, 小组工作+尼画廊, Beijing <br>
 <br>
 Duo performance w/ Wenbo Zhu <br>
 01 Jan 2027, <em>Wujin Tiny Concert Series</em>, Beijing <br>
