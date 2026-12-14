@@ -30,7 +30,7 @@ June 6-13, Jazzinstitut Darmstadt <br>
 5-18 April, Brussels <br>
 <br>
 <em>Solo</em> <br>
-16, Apr 2027, gram bacht, Mechelen <br>
+16, Apr 2027, <em>gram bacht</em>, Mechelen <br>
 <br>
 <em>Solo</em> <br>
 16, Jan 2027, Xiaoye Space, Beijing <br>
