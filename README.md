@@ -30,10 +30,10 @@ June 6-13, Jazzinstitut Darmstadt <br>
 5-18 April, Brussels <br>
 <br>
 <em>Solo</em> <br>
-Festival April 02-04 @ HKW, Berlin <br>
+16, Jan 2027, Xiaoye Space, Beijing <br>
 <br>
-<em>Solo</em> <br>
-TBC, Experimentik, Berlin <br>
+Duo performance w/ Wenbo Zhu <br>
+01 Jan 2027, <em>Wujin Tiny Concert Series</em>, Beijing <br>
 <br>
 **2026** <br>
 <em>le huit intérieur</em> | a lap-top performance <br>
